@@ -1,6 +1,6 @@
 # 👋🏽 Hi, I'm Dj
 
-I am a `24.627` year old Software Engineer in San Francisco, California. 
+I am a `24.69` year old Software Engineer in San Francisco, California. 
 
 Currently I am a Forward Deployed Engineer at [Greptile](https://greptile.com?utm_source=github&utm_campaign=djwashere)!
 
